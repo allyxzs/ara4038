@@ -1,0 +1,7 @@
+name: ara4038
+version: 1.0.0
+description: ARA 4038 Chronicler Baby Shower celebration agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
